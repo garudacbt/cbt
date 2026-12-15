@@ -162,7 +162,7 @@
 
 
 <script>
-    var kelases = JSON.parse('<?=json_encode($kelas)?>');
+    var kelases = <?= json_encode($kelas, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?>;
     var table;
 
     function deleteItem(id) {
