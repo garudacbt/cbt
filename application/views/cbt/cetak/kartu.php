@@ -361,7 +361,9 @@
                         '/>' +
                         '</td>' +
                         '<td style="text-align: center;">' +
-                        '<div id="prev-tandatangan-print" style="font-family: \'Times New Roman\'; font-size: 9pt; line-height: 1; background: url(' + tandatangan + ') no-repeat center; background-size: 100px 60px">' +
+                        '<div id="prev-tandatangan-print" style="position: relative; font-family: \'Times New Roman\'; font-size: 9pt; line-height: 1;">' +
+                        '<img src="' + tandatangan + '" alt="" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 100px; height: 60px; object-fit: contain; z-index: 0; pointer-events: none;">' +
+                        '<div style="position: relative; z-index: 1;">' +
                         '<span>' + oldKota + '</span>, <span>' + oldTgl + '</span>' +
                         '<br>Kepala ' + satuanPend +
                         '<br>' +
@@ -369,6 +371,7 @@
                         '<br>' +
                         '<span>' + kepsek + '</span>' +
                         '<p id="prev-nip" style="margin-top: 4px; margin-bottom: 4px">NIP: '+nipKepsek+'</p>' +
+                        '</div>' +
                         '</div>' +
                         '</td>' +
                         '</tr>' +
@@ -464,7 +467,9 @@
                     '/>' +
                     '</td>' +
                     '<td style="text-align: center;">' +
-                    '<div id="prev-tandatangan-print" style="font-family: \'Times New Roman\'; font-size: 9pt; line-height: 1; background: url(' + tandatangan + ') no-repeat center; background-size: 100px 60px">' +
+                    '<div id="prev-tandatangan-print" style="position: relative; font-family: \'Times New Roman\'; font-size: 9pt; line-height: 1;">' +
+                    '<img src="' + tandatangan + '" alt="" style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 100px; height: 60px; object-fit: contain; z-index: 0; pointer-events: none;">' +
+                    '<div style="position: relative; z-index: 1;">' +
                     '<span>' + oldKota + '</span>, <span>' + oldTgl + '</span>' +
                     '<br>Kepala ' + satuanPend +
                     '<br>' +
@@ -472,6 +477,7 @@
                     '<br>' +
                     '<span>' + kepsek + '</span>' +
                     '<p id="prev-nip" style="margin-top: 4px; margin-bottom: 4px">NIP: '+nipKepsek+'</p>' +
+                    '</div>' +
                     '</div>' +
                     '</td>' +
                     '</tr>' +
