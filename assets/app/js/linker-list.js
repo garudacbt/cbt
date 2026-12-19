@@ -197,7 +197,7 @@ function getRandomInt(max) {
             self.listKiri.forEach(function (kr, idx) {
                 let div = $('<div></div>');
                 div.attr('id', 'item' + kr.key + self.listIdPrefix);
-                div.addClass('col my-2 item-kiri py-1 px-2');
+                div.addClass('col my-2 item-kiri py-1 px-2 text-left');
                 div.css({
                     'background-color': "#FFF",
                     'border': '1px solid #BDBDBD',
@@ -225,7 +225,7 @@ function getRandomInt(max) {
             self.listKanan.forEach(function (kn, idx) {
                 let div = $('<div></div>');
                 div.attr('id', 'item' + kn.key + self.listIdPrefix);
-                div.addClass('col my-2 item-kanan py-1 px-2');
+                div.addClass('col my-2 item-kanan py-1 px-2 text-left');
                 div.css({
                     'background-color': "#FFF",
                     'border': '1px solid #BDBDBD',
@@ -424,7 +424,7 @@ function getRandomInt(max) {
                     trs += '<tr>';
                     $.each(v, function (t, i) {
                         if (t === 0) {
-                            trs += '<td class="baris text-bold align-middle text-center">' + self.convertLinkImage(i) + '</td>';
+                            trs += '<td class="baris text-bold align-middle text-left">' + self.convertLinkImage(i) + '</td>';
                         } else {
                             const selected = i === '1';
                             const checked = selected ? ' checked' : '';
@@ -486,7 +486,7 @@ function getRandomInt(max) {
                 lastKeyKiri = idx + 1
                 let div = $('<div></div>');
                 div.attr('data-id', 'item' + kr.key + self.listIdPrefix);
-                div.addClass('col my-2 item-kiri py-1 px-2');
+                div.addClass('col my-2 item-kiri py-1 px-2 text-left');
                 let edittext = $('<textarea data-id="' + kr.key + '" class="kiri summernote-editor' + self.listIdPrefix + '">' + self.convertLinkImage(kr.value) + '</textarea>');
                 div.append(edittext)
                 contKiri.append(div)
@@ -501,7 +501,7 @@ function getRandomInt(max) {
                 lastKeyKanan = idx
                 let div = $('<div></div>');
                 div.attr('data-id', 'item' + kn.key + self.listIdPrefix);
-                div.addClass('col my-2 item-kanan py-1 px-2');
+                div.addClass('col my-2 item-kanan py-1 px-2 text-left');
                 let edittext = $('<textarea data-id="' + kn.key + '" class="kanan summernote-editor' + self.listIdPrefix + '">' + self.convertLinkImage(kn.value) + '</textarea>');
                 div.append(edittext)
                 contKanan.append(div)
@@ -521,7 +521,7 @@ function getRandomInt(max) {
                 lastKeyKiri += 1
                 let div = $('<div></div>');
                 div.attr('data-id', 'item' + lastKeyKiri + self.listIdPrefix);
-                div.addClass('col my-2 item-kiri py-1 px-2');
+                div.addClass('col my-2 item-kiri py-1 px-2 text-left');
                 let edittext = $('<textarea data-id="' + lastKeyKiri + '" class="kiri summernote-editor' + self.listIdPrefix + '"></textarea>');
                 div.append(edittext)
 
@@ -538,7 +538,7 @@ function getRandomInt(max) {
                 lastKeyKanan += 1
                 let div = $('<div></div>');
                 div.attr('data-id', 'item' + alphabet[lastKeyKanan] + self.listIdPrefix);
-                div.addClass('col my-2 item-kanan py-1 px-2');
+                div.addClass('col my-2 item-kanan py-1 px-2 text-left');
                 let edittext = $('<textarea data-id="' + alphabet[lastKeyKanan] + '" class="kanan summernote-editor' + self.listIdPrefix + '"></textarea>');
                 div.append(edittext)
                 div.insertBefore(btnAddKanan);
